@@ -24,9 +24,7 @@ border-radius: 44%;
 position: absolute;
 font-size: 130%;
 margin-top: 1px;
-margin-left: 2%git remote add origin https://github.com/aavashkarmacharya/todo.git
-git branch -M main
-git push -u origin main;
+margin-left: 2%;
 }
 
 #task{
@@ -50,9 +48,6 @@ git push -u origin main;
 
 }
 
-
-
-
 .box{
     
     text-align: center;
@@ -67,13 +62,13 @@ git push -u origin main;
     background-color: aliceblue;
     padding: 5px;
     border: 10px;
-   border-radius: 5px;
-   margin-bottom: 5px;
-   border: 1px;
-   border-color: black;
-   border: solid;
-   width: 300px;
-   display: flex;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    border: 1px;
+    border-color: black;
+    border: solid;
+    width: 300px;
+    display: flex;
 }
  
 #container{
