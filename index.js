@@ -2,14 +2,20 @@ const task = document.getElementById("task")
 const btn = document.getElementById("btn-sub")
 const item = document.getElementById("task-items")
 
-btn.onclick = function(){
+btn.onclick = ()=>{
     const items = task.value;
     const addedlist = document.createElement("li");
     addedlist.style.listStyleType = "none";
+   if(items==""){
+    alert("task undefined!");
+   }
+   else{
+
     addedlist.innerHTML = items;
     item.appendChild(addedlist);
     addedlist.classList.add("list");
-    console.log(addedlist.className);
+   // console.log(addedlist.className);
+
     const check = document.createElement("button");
     check.innerHTML = "✔";
     check.onclick = ()=> {
@@ -19,5 +25,6 @@ btn.onclick = function(){
     }
     check.classList.add("box");
    addedlist.appendChild(check);
-   console.log(check.className)
+   //console.log(check.className)
+}
 }
